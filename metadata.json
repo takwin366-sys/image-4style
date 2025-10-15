@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Style Transformer",
+  "description": "Transform your photos into unique artworks with AI. Choose a style like cartoon, caricature, Ghibli, or Pixar, and let the AI generate a new version of your image.",
+  "requestFramePermissions": []
+}
